@@ -1,0 +1,22 @@
+package sk.sksv.uberclone.screen
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import com.google.maps.android.compose.GoogleMap
+import com.google.maps.android.compose.rememberCameraPositionState
+
+@Composable
+fun UberCloneMap(modifier: Modifier = Modifier) {
+    val cameraPositionState = rememberCameraPositionState()
+    Box(modifier = Modifier.fillMaxSize()) {
+        //1.Google map
+        GoogleMap(
+            modifier = Modifier.fillMaxSize(),
+            cameraPositionState = cameraPositionState
+        ){
+
+        }
+    }
+}

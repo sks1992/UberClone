@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "718788847478",
+    "project_id": "uberclone-124cd",
+    "storage_bucket": "uberclone-124cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718788847478:android:4549c98ce030b8ccb13c57",
+        "android_client_info": {
+          "package_name": "sk.sksv.uberclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdSI_PCg-V51ynHClKxoHnJ6ZulywCiKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
